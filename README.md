@@ -17,9 +17,9 @@ um conceito básico de estruturas condicionais e manipulação de dados em Pytho
 
 Requer Python 3. Para rodar qualquer exercício:
 
-\`\`\`bash
+```bash
 python exercicios/nome_do_arquivo.py
-\`\`\`
+```
 
 ## Tecnologias
 
